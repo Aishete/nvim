@@ -39,6 +39,7 @@ Plug('ron-rs/ron.vim') --ron syntax highlighting
 Plug('MeanderingProgrammer/render-markdown.nvim') --render md inline
 Plug('emmanueltouzery/decisive.nvim') --view csv files
 Plug('folke/twilight.nvim') --surrounding dim
+Plug('nosduco/remote-sshfs.nvim')
 
 vim.call('plug#end')
 
@@ -64,6 +65,7 @@ require("plugins.render-markdown")
 -- require("plugins.treesitter")
 -- require("plugins.twilight")
 -- require("plugins.which-key")
+require("plugins.rsshrs")
 
 vim.defer_fn(function() 
 		--defer non-essential configs,

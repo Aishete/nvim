@@ -1,5 +1,4 @@
 -- mappings, including plugins
-
 local function map(m, k, v)
 	vim.keymap.set(m, k, v, { noremap = true, silent = true })
 end
@@ -8,7 +7,6 @@ end
 map("", "<Space>", "<Nop>")
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
-
 -- buffers
 map("n", "<S-l>", ":bnext<CR>")
 map("n", "<S-h>", ":bprevious<CR>")
